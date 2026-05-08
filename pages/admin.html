@@ -4,17 +4,24 @@
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>Panel Admin | SportZone Pro</title>
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css"
+      integrity="sha512-SnH5WK+bZxgPHs44uWix+LLJAJ9/2PkPKZ5QiAj6Ta86w+fsb2TkR4j8v+4Zr8QfQf8Wf8RZ2T9j4YjR0M4M2Q=="
+      crossorigin="anonymous"
+      referrerpolicy="no-referrer"
+    />
     <link rel="stylesheet" href="../css/admin.css" />
   </head>
   <body>
     <header class="admin-header">
-      <h1>Panel Administrativo</h1>
-      <a href="../index.html">Volver a la tienda</a>
+      <h1><i class="fa-solid fa-screwdriver-wrench"></i> Panel Administrativo</h1>
+      <a href="../index.html"><i class="fa-solid fa-store"></i> Volver a la tienda</a>
     </header>
 
     <main class="admin-layout">
       <section class="card">
-        <h2>Crear / Editar producto</h2>
+        <h2><i class="fa-solid fa-box-open"></i> Crear / Editar producto</h2>
         <form id="productForm">
           <input type="hidden" name="id" />
           <label>Nombre <input name="nombre" required /></label>
@@ -35,14 +42,14 @@
               <option value="inactivo">Inactivo</option>
             </select>
           </label>
-          <button type="submit">Guardar producto</button>
-          <button type="button" id="resetForm">Limpiar</button>
+          <button type="submit"><i class="fa-solid fa-floppy-disk"></i> Guardar producto</button>
+          <button type="button" id="resetForm"><i class="fa-solid fa-broom"></i> Limpiar</button>
           <p class="feedback" id="productFeedback"></p>
         </form>
       </section>
 
       <section class="card">
-        <h2>Movimiento de stock</h2>
+        <h2><i class="fa-solid fa-arrows-rotate"></i> Movimiento de stock</h2>
         <form id="stockForm">
           <label>
             Producto
@@ -59,13 +66,13 @@
           </label>
           <label>Cantidad <input name="cantidad" type="number" min="1" required /></label>
           <label>Descripción <input name="descripcion" /></label>
-          <button type="submit">Registrar movimiento</button>
+          <button type="submit"><i class="fa-solid fa-clipboard-check"></i> Registrar movimiento</button>
           <p class="feedback" id="stockFeedback"></p>
         </form>
       </section>
 
       <section class="card card-full">
-        <h2>Productos</h2>
+        <h2><i class="fa-solid fa-table-list"></i> Productos</h2>
         <div class="table-wrap">
           <table>
             <thead>
@@ -84,7 +91,7 @@
       </section>
 
       <section class="card card-full">
-        <h2>Historial de stock</h2>
+        <h2><i class="fa-solid fa-clock-rotate-left"></i> Historial de stock</h2>
         <div class="table-wrap">
           <table>
             <thead>
@@ -102,7 +109,7 @@
       </section>
 
       <section class="card card-full">
-        <h2>Perfil del autor (edición protegida)</h2>
+        <h2><i class="fa-solid fa-id-card"></i> Perfil del autor (edición protegida)</h2>
         <p class="small-muted">
           Solo quien conozca el PIN del autor puede modificar estos datos.
         </p>
@@ -111,13 +118,13 @@
             <label>Configurar PIN (primera vez)
               <input type="password" name="pin" minlength="4" placeholder="PIN privado" />
             </label>
-            <button type="submit">Guardar PIN</button>
+            <button type="submit"><i class="fa-solid fa-lock"></i> Guardar PIN</button>
           </form>
           <form id="authorUnlockForm">
             <label>Desbloquear edición con PIN
               <input type="password" name="pin" minlength="4" placeholder="Ingresa tu PIN" />
             </label>
-            <button type="submit">Desbloquear</button>
+            <button type="submit"><i class="fa-solid fa-unlock-keyhole"></i> Desbloquear</button>
           </form>
         </div>
         <form id="authorForm">
@@ -126,7 +133,7 @@
           <label>Email <input name="email" type="email" required /></label>
           <label>GitHub o portafolio <input name="github" /></label>
           <label>Descripción <textarea name="descripcion" rows="3" required></textarea></label>
-          <button type="submit">Guardar datos del autor</button>
+          <button type="submit"><i class="fa-solid fa-user-check"></i> Guardar datos del autor</button>
           <p class="feedback" id="authorFeedback"></p>
         </form>
       </section>

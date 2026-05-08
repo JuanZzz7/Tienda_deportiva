@@ -51,9 +51,16 @@ function renderProductsTable() {
         <td>${product.estado}</td>
         <td>
           <div class="action-group">
-            <button class="outline" data-action="edit" data-id="${product.id}">Editar</button>
-            <button class="danger" data-action="delete" data-id="${product.id}">Eliminar</button>
-            <button data-action="toggle" data-id="${product.id}">${product.estado === "activo" ? "Desactivar" : "Activar"}</button>
+            <button class="outline" data-action="edit" data-id="${product.id}">
+              <i class="fa-solid fa-pen-to-square"></i> Editar
+            </button>
+            <button class="danger" data-action="delete" data-id="${product.id}">
+              <i class="fa-solid fa-trash"></i> Eliminar
+            </button>
+            <button data-action="toggle" data-id="${product.id}">
+              <i class="fa-solid ${product.estado === "activo" ? "fa-toggle-off" : "fa-toggle-on"}"></i>
+              ${product.estado === "activo" ? "Desactivar" : "Activar"}
+            </button>
           </div>
         </td>
       </tr>

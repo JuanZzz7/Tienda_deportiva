@@ -4,18 +4,25 @@
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>SportZone Pro</title>
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css"
+      integrity="sha512-SnH5WK+bZxgPHs44uWix+LLJAJ9/2PkPKZ5QiAj6Ta86w+fsb2TkR4j8v+4Zr8QfQf8Wf8RZ2T9j4YjR0M4M2Q=="
+      crossorigin="anonymous"
+      referrerpolicy="no-referrer"
+    />
     <link rel="stylesheet" href="./css/main.css" />
   </head>
   <body>
     <header class="site-header">
       <nav class="nav container">
-        <a class="brand" href="#home">SportZone Pro</a>
+        <a class="brand" href="#home"><i class="fa-solid fa-dumbbell"></i> SportZone Pro</a>
         <ul class="nav-links">
-          <li><a href="#home">Inicio</a></li>
-          <li><a href="#productos">Productos</a></li>
-          <li><a href="#nosotros">Nosotros</a></li>
-          <li><a href="#contacto">Contáctanos</a></li>
-          <li><a href="./pages/admin.html">Panel Admin</a></li>
+          <li><a href="#home"><i class="fa-solid fa-house"></i> Inicio</a></li>
+          <li><a href="#productos"><i class="fa-solid fa-bag-shopping"></i> Productos</a></li>
+          <li><a href="#nosotros"><i class="fa-solid fa-circle-info"></i> Nosotros</a></li>
+          <li><a href="#contacto"><i class="fa-solid fa-envelope"></i> Contáctanos</a></li>
+          <li><a href="./pages/admin.html"><i class="fa-solid fa-user-gear"></i> Panel Admin</a></li>
         </ul>
       </nav>
     </header>
@@ -31,7 +38,7 @@
 
       <section id="productos" class="section container">
         <div class="section-header">
-          <h2>Productos</h2>
+          <h2><i class="fa-solid fa-layer-group"></i> Productos</h2>
           <div class="filters">
             <input id="searchInput" type="search" placeholder="Buscar por nombre..." />
             <select id="categoryFilter">
@@ -44,7 +51,7 @@
 
       <section id="nosotros" class="section section-muted">
         <div class="container">
-          <h2>Nosotros</h2>
+          <h2><i class="fa-solid fa-people-group"></i> Nosotros</h2>
           <p>
             SportZone Pro nace para acercar implementos deportivos de alto rendimiento a
             atletas y aficionados.
@@ -56,12 +63,12 @@
       </section>
 
       <section id="contacto" class="section container">
-        <h2>Contáctanos</h2>
+        <h2><i class="fa-solid fa-address-book"></i> Contáctanos</h2>
         <form id="contactForm" novalidate>
-          <label>Nombre <input name="name" type="text" required /></label>
-          <label>Correo <input name="email" type="email" required /></label>
-          <label>Mensaje <textarea name="message" rows="4" required></textarea></label>
-          <button type="submit">Enviar mensaje</button>
+          <label><i class="fa-regular fa-user"></i> Nombre <input name="name" type="text" required /></label>
+          <label><i class="fa-regular fa-envelope"></i> Correo <input name="email" type="email" required /></label>
+          <label><i class="fa-regular fa-message"></i> Mensaje <textarea name="message" rows="4" required></textarea></label>
+          <button type="submit"><i class="fa-solid fa-paper-plane"></i> Enviar mensaje</button>
           <p id="contactFeedback" class="feedback"></p>
         </form>
       </section>
@@ -77,22 +84,22 @@
 
     <aside class="chatbot chatbot-hidden" id="chatbot" aria-hidden="true">
       <div class="chatbot-header">
-        <h3>Asistente SportZone</h3>
+        <h3><i class="fa-solid fa-headset"></i> Asistente SportZone</h3>
         <button id="chatbotClose" class="chatbot-close" type="button" aria-label="Cerrar chat">×</button>
       </div>
       <p class="small">Responde solo sobre productos, stock, categorías, tienda y horarios.</p>
       <div id="chatMessages" class="chat-messages"></div>
       <form id="chatForm">
         <input id="chatInput" type="text" placeholder="Haz una pregunta..." required />
-        <button type="submit">Enviar</button>
+        <button type="submit"><i class="fa-solid fa-paper-plane"></i> Enviar</button>
       </form>
     </aside>
 
     <footer class="site-footer">
       <div class="container">
-        <p>SportZone Pro · Bogotá, Colombia</p>
-        <p>Email: contacto@sportzonepro.co · Tel: +57 300 000 0000</p>
-        <p>Redes: Instagram · Facebook · TikTok</p>
+        <p><i class="fa-solid fa-location-dot"></i> SportZone Pro · Bogotá, Colombia</p>
+        <p><i class="fa-solid fa-at"></i> contacto@sportzonepro.co · <i class="fa-solid fa-phone"></i> +57 300 000 0000</p>
+        <p><i class="fa-brands fa-instagram"></i> Instagram · <i class="fa-brands fa-facebook"></i> Facebook · <i class="fa-brands fa-tiktok"></i> TikTok</p>
         <div id="authorPublicCard" class="author-public-card"></div>
       </div>
     </footer>

@@ -42,6 +42,9 @@ body {
   font-weight: 700;
   color: var(--primary);
   text-decoration: none;
+  display: inline-flex;
+  align-items: center;
+  gap: 0.45rem;
 }
 
 .nav-links {
@@ -55,6 +58,17 @@ body {
 .nav-links a {
   color: var(--text);
   text-decoration: none;
+  display: inline-flex;
+  align-items: center;
+  gap: 0.35rem;
+}
+
+h2 i,
+h3 i,
+label i,
+button i,
+p i {
+  margin-right: 0.35rem;
 }
 
 .hero {
@@ -237,6 +251,13 @@ button {
   fill: #fff;
 }
 
+.chatbot-toggle-hidden {
+  opacity: 0;
+  visibility: hidden;
+  pointer-events: none;
+  transform: scale(0.9);
+}
+
 .chat-messages {
   min-height: 110px;
   max-height: 200px;
@@ -256,6 +277,12 @@ button {
 
 #chatInput {
   flex: 1;
+  min-width: 0;
+}
+
+#chatForm button {
+  flex: 0 0 auto;
+  white-space: nowrap;
 }
 
 .small {

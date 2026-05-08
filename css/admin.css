@@ -28,6 +28,15 @@ body {
   text-decoration: none;
 }
 
+.admin-header h1,
+.admin-header a,
+h2,
+button {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.4rem;
+}
+
 .admin-layout {
   width: min(1200px, 94%);
   margin: 1rem auto 2rem;

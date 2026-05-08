@@ -112,6 +112,7 @@ async function setupChatbot() {
 
   function openChatbot() {
     chatbot.classList.remove("chatbot-hidden");
+    toggleBtn.classList.add("chatbot-toggle-hidden");
     chatbot.setAttribute("aria-hidden", "false");
     toggleBtn.setAttribute("aria-expanded", "true");
     setTimeout(() => input.focus(), 60);
@@ -119,6 +120,7 @@ async function setupChatbot() {
 
   function closeChatbot() {
     chatbot.classList.add("chatbot-hidden");
+    toggleBtn.classList.remove("chatbot-toggle-hidden");
     chatbot.setAttribute("aria-hidden", "true");
     toggleBtn.setAttribute("aria-expanded", "false");
   }
