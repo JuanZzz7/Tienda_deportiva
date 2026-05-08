@@ -1,0 +1,167 @@
+[
+  {
+    "id": "p-001",
+    "nombre": "Balon Futbol Pro",
+    "descripcion": "Balon profesional cosido a mano para entrenamiento y competencia.",
+    "categoria": "Balones",
+    "precio": 120000,
+    "stock": 25,
+    "imagen": "https://images.unsplash.com/photo-1526232761682-d26e03ac148e?auto=format&fit=crop&w=800&q=60",
+    "estado": "activo",
+    "fechaCreacion": "2026-05-01T10:00:00.000Z"
+  },
+  {
+    "id": "p-002",
+    "nombre": "Pesas Hexagonales 10kg",
+    "descripcion": "Mancuernas de hierro recubiertas para rutinas de fuerza.",
+    "categoria": "Pesas",
+    "precio": 180000,
+    "stock": 18,
+    "imagen": "https://images.unsplash.com/photo-1517838277536-f5f99be501cd?auto=format&fit=crop&w=800&q=60",
+    "estado": "activo",
+    "fechaCreacion": "2026-05-01T10:03:00.000Z"
+  },
+  {
+    "id": "p-003",
+    "nombre": "Guantes Fitness Grip",
+    "descripcion": "Guantes transpirables con agarre antideslizante.",
+    "categoria": "Guantes",
+    "precio": 55000,
+    "stock": 40,
+    "imagen": "https://images.unsplash.com/photo-1599058917212-d750089bc07e?auto=format&fit=crop&w=800&q=60",
+    "estado": "activo",
+    "fechaCreacion": "2026-05-01T10:05:00.000Z"
+  },
+  {
+    "id": "p-004",
+    "nombre": "Camiseta Dry Fit",
+    "descripcion": "Camiseta deportiva liviana de secado rapido.",
+    "categoria": "Ropa deportiva",
+    "precio": 70000,
+    "stock": 35,
+    "imagen": "https://images.unsplash.com/photo-1503341504253-dff4815485f1?auto=format&fit=crop&w=800&q=60",
+    "estado": "activo",
+    "fechaCreacion": "2026-05-01T10:08:00.000Z"
+  },
+  {
+    "id": "p-005",
+    "nombre": "Leggings Compresion",
+    "descripcion": "Leggings de alto ajuste para entrenamiento funcional.",
+    "categoria": "Ropa deportiva",
+    "precio": 98000,
+    "stock": 22,
+    "imagen": "https://images.unsplash.com/photo-1546483875-ad9014c88eba?auto=format&fit=crop&w=800&q=60",
+    "estado": "activo",
+    "fechaCreacion": "2026-05-01T10:10:00.000Z"
+  },
+  {
+    "id": "p-006",
+    "nombre": "Banda Elastica Resistencia Media",
+    "descripcion": "Banda para movilidad, gluteo y fuerza de tren inferior.",
+    "categoria": "Bandas elasticas",
+    "precio": 32000,
+    "stock": 60,
+    "imagen": "https://images.unsplash.com/photo-1594737625785-c74f8c5d024f?auto=format&fit=crop&w=800&q=60",
+    "estado": "activo",
+    "fechaCreacion": "2026-05-01T10:11:00.000Z"
+  },
+  {
+    "id": "p-007",
+    "nombre": "Banda Elastica Resistencia Alta",
+    "descripcion": "Banda de alta tension para rutinas avanzadas.",
+    "categoria": "Bandas elasticas",
+    "precio": 39000,
+    "stock": 42,
+    "imagen": "https://images.unsplash.com/photo-1549576490-b0b4831ef60a?auto=format&fit=crop&w=800&q=60",
+    "estado": "activo",
+    "fechaCreacion": "2026-05-01T10:12:00.000Z"
+  },
+  {
+    "id": "p-008",
+    "nombre": "Botella Termica 750ml",
+    "descripcion": "Botella deportiva de acero inoxidable con aislamiento.",
+    "categoria": "Accesorios fitness",
+    "precio": 48000,
+    "stock": 50,
+    "imagen": "https://images.unsplash.com/photo-1601758064228-f2fd4f7a49f4?auto=format&fit=crop&w=800&q=60",
+    "estado": "activo",
+    "fechaCreacion": "2026-05-01T10:13:00.000Z"
+  },
+  {
+    "id": "p-009",
+    "nombre": "Set Protecciones Rodilla",
+    "descripcion": "Protecciones acolchadas para entrenamiento intenso.",
+    "categoria": "Protecciones",
+    "precio": 86000,
+    "stock": 27,
+    "imagen": "https://images.unsplash.com/photo-1517649763962-0c623066013b?auto=format&fit=crop&w=800&q=60",
+    "estado": "activo",
+    "fechaCreacion": "2026-05-01T10:14:00.000Z"
+  },
+  {
+    "id": "p-010",
+    "nombre": "Set Conos Entrenamiento x20",
+    "descripcion": "Conos de agilidad para futbol y entrenamiento funcional.",
+    "categoria": "Implementos de entrenamiento",
+    "precio": 65000,
+    "stock": 30,
+    "imagen": "https://images.unsplash.com/photo-1471295253337-3ceaaedca402?auto=format&fit=crop&w=800&q=60",
+    "estado": "activo",
+    "fechaCreacion": "2026-05-01T10:15:00.000Z"
+  },
+  {
+    "id": "p-011",
+    "nombre": "Cuerda de Saltar Pro",
+    "descripcion": "Cuerda ajustable con rodamientos para cardio.",
+    "categoria": "Accesorios fitness",
+    "precio": 42000,
+    "stock": 45,
+    "imagen": "https://images.unsplash.com/photo-1599058917765-a780eda07a3e?auto=format&fit=crop&w=800&q=60",
+    "estado": "activo",
+    "fechaCreacion": "2026-05-01T10:16:00.000Z"
+  },
+  {
+    "id": "p-012",
+    "nombre": "Bicicleta Urbana Sport 700",
+    "descripcion": "Bicicleta de aluminio para ciudad con 7 velocidades.",
+    "categoria": "Bicicletas",
+    "precio": 1450000,
+    "stock": 9,
+    "imagen": "https://images.unsplash.com/photo-1485965120184-e220f721d03e?auto=format&fit=crop&w=800&q=60",
+    "estado": "activo",
+    "fechaCreacion": "2026-05-01T10:18:00.000Z"
+  },
+  {
+    "id": "p-013",
+    "nombre": "Bicicleta MTB Trail 29",
+    "descripcion": "Bicicleta de montana con freno de disco hidraulico.",
+    "categoria": "Bicicletas",
+    "precio": 2350000,
+    "stock": 6,
+    "imagen": "https://images.unsplash.com/photo-1511994298241-608e28f14fde?auto=format&fit=crop&w=800&q=60",
+    "estado": "activo",
+    "fechaCreacion": "2026-05-01T10:20:00.000Z"
+  },
+  {
+    "id": "p-014",
+    "nombre": "Balon Basquet Outdoor",
+    "descripcion": "Balon de caucho para canchas exteriores.",
+    "categoria": "Balones",
+    "precio": 95000,
+    "stock": 21,
+    "imagen": "https://images.unsplash.com/photo-1519861531473-9200262188bf?auto=format&fit=crop&w=800&q=60",
+    "estado": "activo",
+    "fechaCreacion": "2026-05-01T10:22:00.000Z"
+  },
+  {
+    "id": "p-015",
+    "nombre": "Kettlebell 12kg",
+    "descripcion": "Pesa rusa para ejercicios de potencia y resistencia.",
+    "categoria": "Pesas",
+    "precio": 140000,
+    "stock": 14,
+    "imagen": "https://images.unsplash.com/photo-1534438327276-14e5300c3a48?auto=format&fit=crop&w=800&q=60",
+    "estado": "activo",
+    "fechaCreacion": "2026-05-01T10:25:00.000Z"
+  }
+]

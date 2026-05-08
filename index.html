@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>SportZone Pro</title>
+    <link rel="stylesheet" href="./css/main.css" />
+  </head>
+  <body>
+    <header class="site-header">
+      <nav class="nav container">
+        <a class="brand" href="#home">SportZone Pro</a>
+        <ul class="nav-links">
+          <li><a href="#home">Inicio</a></li>
+          <li><a href="#productos">Productos</a></li>
+          <li><a href="#nosotros">Nosotros</a></li>
+          <li><a href="#contacto">Contáctanos</a></li>
+          <li><a href="./pages/admin.html">Panel Admin</a></li>
+        </ul>
+      </nav>
+    </header>
+
+    <main>
+      <section id="home" class="hero">
+        <div class="container">
+          <h1>Todo lo que necesitas para entrenar como un profesional</h1>
+          <p>Implementos deportivos de calidad para cada etapa de tu entrenamiento.</p>
+          <div class="hero-categories" id="featuredCategories"></div>
+        </div>
+      </section>
+
+      <section id="productos" class="section container">
+        <div class="section-header">
+          <h2>Productos</h2>
+          <div class="filters">
+            <input id="searchInput" type="search" placeholder="Buscar por nombre..." />
+            <select id="categoryFilter">
+              <option value="">Todas las categorías</option>
+            </select>
+          </div>
+        </div>
+        <div class="grid" id="productGrid"></div>
+      </section>
+
+      <section id="nosotros" class="section section-muted">
+        <div class="container">
+          <h2>Nosotros</h2>
+          <p>
+            SportZone Pro nace para acercar implementos deportivos de alto rendimiento a
+            atletas y aficionados.
+          </p>
+          <p><strong>Misión:</strong> impulsar hábitos saludables con equipamiento confiable.</p>
+          <p><strong>Visión:</strong> ser la tienda deportiva referente en Colombia.</p>
+          <p><strong>Valores:</strong> compromiso, calidad, innovación y servicio.</p>
+        </div>
+      </section>
+
+      <section id="contacto" class="section container">
+        <h2>Contáctanos</h2>
+        <form id="contactForm" novalidate>
+          <label>Nombre <input name="name" type="text" required /></label>
+          <label>Correo <input name="email" type="email" required /></label>
+          <label>Mensaje <textarea name="message" rows="4" required></textarea></label>
+          <button type="submit">Enviar mensaje</button>
+          <p id="contactFeedback" class="feedback"></p>
+        </form>
+      </section>
+    </main>
+
+    <button id="chatbotToggle" class="chatbot-toggle" aria-label="Abrir chat" aria-expanded="false">
+      <svg viewBox="0 0 24 24" aria-hidden="true">
+        <path
+          d="M12 3C6.48 3 2 6.94 2 11.8c0 2.63 1.34 4.99 3.46 6.62L4.5 22l4.14-2.28c1.06.29 2.18.45 3.36.45 5.52 0 10-3.94 10-8.8S17.52 3 12 3zm0 2c4.42 0 8 3.04 8 6.8s-3.58 6.8-8 6.8c-1.13 0-2.2-.2-3.17-.56l-.69-.25-1.58.87.4-1.51-.64-.46C4.86 16.3 4 14.63 4 11.8 4 8.04 7.58 5 12 5zm-3 5a1 1 0 100 2h6a1 1 0 100-2H9zm0 3a1 1 0 100 2h4a1 1 0 100-2H9z"
+        />
+      </svg>
+    </button>
+
+    <aside class="chatbot chatbot-hidden" id="chatbot" aria-hidden="true">
+      <div class="chatbot-header">
+        <h3>Asistente SportZone</h3>
+        <button id="chatbotClose" class="chatbot-close" type="button" aria-label="Cerrar chat">×</button>
+      </div>
+      <p class="small">Responde solo sobre productos, stock, categorías, tienda y horarios.</p>
+      <div id="chatMessages" class="chat-messages"></div>
+      <form id="chatForm">
+        <input id="chatInput" type="text" placeholder="Haz una pregunta..." required />
+        <button type="submit">Enviar</button>
+      </form>
+    </aside>
+
+    <footer class="site-footer">
+      <div class="container">
+        <p>SportZone Pro · Bogotá, Colombia</p>
+        <p>Email: contacto@sportzonepro.co · Tel: +57 300 000 0000</p>
+        <p>Redes: Instagram · Facebook · TikTok</p>
+        <div id="authorPublicCard" class="author-public-card"></div>
+      </div>
+    </footer>
+
+    <div id="modalRoot"></div>
+    <script type="module" src="./js/main.js"></script>
+  </body>
+</html>
