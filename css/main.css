@@ -47,6 +47,23 @@ body {
   gap: 0.45rem;
 }
 
+.brand-fallback-icon {
+  width: 40px;
+  height: 40px;
+  border-radius: 999px;
+  display: grid;
+  place-items: center;
+  background: #e8f7f1;
+  color: var(--primary);
+  border: 2px solid #ffffff;
+  box-shadow: 0 3px 10px rgba(0, 0, 0, 0.12);
+}
+
+.brand-text {
+  font-weight: 800;
+  letter-spacing: 0.2px;
+}
+
 .nav-links {
   display: flex;
   gap: 1rem;
@@ -74,6 +91,35 @@ p i {
 .hero {
   background: linear-gradient(120deg, #effff8 0%, #ecf3ff 100%);
   padding: 4rem 0;
+}
+
+.hero-logo-wrap {
+  width: min(460px, 100%);
+  margin: 0 auto 1.2rem;
+  background: radial-gradient(circle at center, #101216 0%, #07090b 100%);
+  border-radius: 1rem;
+  padding: 0.7rem;
+  box-shadow: 0 20px 38px rgba(0, 0, 0, 0.2);
+}
+
+.hero-logo-fallback {
+  min-height: 180px;
+  display: grid;
+  place-items: center;
+  text-align: center;
+  gap: 0.5rem;
+  color: #e8f1ff;
+}
+
+.hero-logo-fallback i {
+  font-size: 2rem;
+  color: #21a3ff;
+}
+
+.hero-logo-fallback span {
+  font-size: clamp(1.2rem, 3vw, 1.7rem);
+  font-weight: 800;
+  letter-spacing: 0.3px;
 }
 
 .hero h1 {
@@ -406,12 +452,22 @@ button {
     padding: 2.8rem 0;
   }
 
+  .hero-logo-wrap {
+    margin-bottom: 0.85rem;
+    border-radius: 0.8rem;
+    padding: 0.45rem;
+  }
+
   .hero h1 {
     font-size: 1.45rem;
   }
 
   .brand {
     font-size: 1.05rem;
+  }
+
+  .brand-text {
+    font-size: 0.98rem;
   }
 
   .nav-links {

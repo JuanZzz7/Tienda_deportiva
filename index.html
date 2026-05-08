@@ -4,19 +4,20 @@
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>SportZone Pro</title>
+    <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect width='100' height='100' rx='20' fill='%2300a86b'/%3E%3Ctext x='50' y='62' font-size='42' text-anchor='middle' fill='white' font-family='Arial'%3ESZ%3C/text%3E%3C/svg%3E" />
     <link
       rel="stylesheet"
       href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css"
-      integrity="sha512-SnH5WK+bZxgPHs44uWix+LLJAJ9/2PkPKZ5QiAj6Ta86w+fsb2TkR4j8v+4Zr8QfQf8Wf8RZ2T9j4YjR0M4M2Q=="
-      crossorigin="anonymous"
-      referrerpolicy="no-referrer"
     />
     <link rel="stylesheet" href="./css/main.css" />
   </head>
   <body>
     <header class="site-header">
       <nav class="nav container">
-        <a class="brand" href="#home"><i class="fa-solid fa-dumbbell"></i> SportZone Pro</a>
+        <a class="brand" href="#home" aria-label="SportZone Pro inicio">
+          <i class="fa-solid fa-dumbbell brand-fallback-icon" aria-hidden="true"></i>
+          <span class="brand-text">SportZone Pro</span>
+        </a>
         <ul class="nav-links">
           <li><a href="#home"><i class="fa-solid fa-house"></i> Inicio</a></li>
           <li><a href="#productos"><i class="fa-solid fa-bag-shopping"></i> Productos</a></li>
@@ -30,6 +31,12 @@
     <main>
       <section id="home" class="hero">
         <div class="container">
+          <div class="hero-logo-wrap">
+            <div class="hero-logo-fallback">
+              <i class="fa-solid fa-dumbbell"></i>
+              <span>SportZone Pro</span>
+            </div>
+          </div>
           <h1>Todo lo que necesitas para entrenar como un profesional</h1>
           <p>Implementos deportivos de calidad para cada etapa de tu entrenamiento.</p>
           <div class="hero-categories" id="featuredCategories"></div>
